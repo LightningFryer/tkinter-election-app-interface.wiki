@@ -10,3 +10,4 @@
 4. Add icons and images where deemed necessary
 5. Publish a demo release
 6. ~~Make the Voter Panel~~ 
+7. Learn how `after()` works

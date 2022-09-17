@@ -9,4 +9,4 @@
 3. Implement proper functions for the buttons in the Admin Panel
 4. Add icons and images where deemed necessary
 5. Publish a demo release
-6. Make the Voter Panel 
+6. ~~Make the Voter Panel~~ 

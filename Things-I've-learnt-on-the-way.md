@@ -1,0 +1,3 @@
+# Framing is important
+
+**Framing your panels is important**, and don't let anyone tell you different. Imagine a panel in your window consisting of buttons and labels. Never try to hide the buttons and labels one by one, and I'm speaking from experience because there is a much simpler way. Using frames in tkinter to divide your panels is not only efficient but also helps you to plan a roadmap for your project in your mind easily. Imagine packing for a trip: Would you just take all your essentials in your hand? No way! You would instead organize everything in a _suitcase_! So imagine your frame to be your suitcase and your widgets to be the essentials to be organized in said suitcase. I hope you have an idea of how important framing is now.  

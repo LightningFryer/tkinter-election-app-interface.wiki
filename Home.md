@@ -11,4 +11,4 @@
 5. ~~Publish a demo release~~
 6. ~~Make the Voter Panel~~ 
 7. Learn how `after()` works
-8. Make a page dedicated to the things I've learnt about tkinter since the start of this project
+8. ~~Make a page dedicated to the things I've learnt about tkinter since the start of this project~~
